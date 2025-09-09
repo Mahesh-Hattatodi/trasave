@@ -1,0 +1,57 @@
+:root {
+  --color-primary: hsl(120, 43%, 50%);
+  --color-secondary: hsl(0, 0%, 100%);
+  --color-tertiary: hsl(0, 0%, 0%);
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+
+  --button-width-xm: 6rem;
+  --button-width-sm: 10rem;
+  --button-width-md: 13rem;
+  --button-width-lg: 18rem;
+
+  --border-radius-sm: 0.625rem;
+  --border-radius-md: 0.85rem;
+  --border-radius-lg: 1rem;
+
+  --fs-base: 1rem;
+  --fs-sm: clamp(0.875rem, 1vw, 0.95rem);
+  --fs-md: clamp(1rem, 1.5rem, 1.25rem);
+  --fs-lg: clamp(1.25rem, 2rem, 1.5rem);
+  --fs-llg: clamp(3rem, 2.5rem, 3.25rem);
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  margin: 0 4rem;
+  padding: 0 auto;
+  box-sizing: border-box;
+  background-color: var(--color-tertiary);
+  color: var(--color-secondary);
+  line-height: 1.2;
+}
+
+.nunito-normal {
+  font-weight: 400;
+}
+
+.nunito-bold {
+  font-weight: 700;
+}
+
+.nunito-italic {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.primary-button {
+  border-radius: var(--border-radius-sm);
+  padding: var(--space-sm) 0;
+  background-color: var(--color-primary);
+  font-size: var(--fs-md);
+  color: var(--color-secondary);
+}
